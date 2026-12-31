@@ -13,7 +13,7 @@ Personal additions for [Hermes Agent](https://hermes-agent.nousresearch.com) (te
 | `/effort <level>` | Alias for the built-in `/reasoning`: change reasoning effort without re-picking the model (TUI core patch; quick command elsewhere). |
 | Voice input (TinyASR) | Local, CPU-only Turkish/English speech-to-text for `/voice on`. `tinyasr/setup.sh` fetches and builds [TinyASR](https://github.com/dkaraush/tinyasr) into `~/.hermes/tinyasr`. Needs `git`, `curl`, `ffmpeg`; microphone capture needs Hermes' `audio-io` extra. |
 | `/sessions` fix | Core patch: hides empty, untitled launch-stub rows so the recent-sessions list shows titled sessions instead of bare IDs. |
-
+| `/resume`  |  Short alias for `/sessions` (TUI core patch; quick command elsewhere). `/resume` is already built in. |
 ## Install
 
 ```bash
