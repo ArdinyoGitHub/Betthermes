@@ -1,4 +1,4 @@
-# Betthermes
+<p align="center"><img src="assets/logo.png" alt="Betthermes" width="600"></p>
 
 Ardin's Hermes Toolkit.
 
