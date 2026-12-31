@@ -1,0 +1,35 @@
+name: ardins-hermes-toolkit
+label: Ardin's Hermes Toolkit
+kind: standalone
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+license: MIT
+author: ardao
+description: >
+  Personal Hermes additions in one place: /handoff_context (summarise the session into
+  handoff.md and continue from it only), /toolkit (status), and the /sessions listing fix
+  (a core patch applied by install.sh, re-applied after hermes update).
+  install.sh also adds /effort (alias of /reasoning) and local TinyASR speech-to-text.
+requires_hermes: ">=0.23.0"
+provides_tools: []
+provides_hooks: []
+provides_middleware: [llm_request]
+tags: [context, summary, session, toolkit]
+config_schema:
+  filename:
+    type: str
+    default: "handoff.md"
+    description: "Name of the handoff file written in the session's working folder."
+  max_transcript_chars:
+    type: int
+    default: 300000
+    description: "Upper bound on transcript text sent to the summariser (oldest part is trimmed first)."
+  max_tool_chars:
+    type: int
+    default: 2000
+    description: "Each tool result / tool-call argument is clipped to this many characters in the transcript."
+  summary_max_tokens:
+    type: int
+    default: 4000
+    description: "Maximum length of the generated handoff document, in tokens."
